@@ -1,0 +1,761 @@
+Venue,Result,Opponent,Team
+Away,W,Burnley FC,Manchester City FC
+Home,W,Newcastle United FC,Manchester City FC
+Away,W,Sheffield United FC,Manchester City FC
+Home,W,Fulham FC,Manchester City FC
+Away,W,West Ham United FC,Manchester City FC
+Home,W,Nottingham Forest FC,Manchester City FC
+Away,L,Wolverhampton Wanderers FC,Manchester City FC
+Away,L,Arsenal FC,Manchester City FC
+Home,W,Brighton & Hove Albion FC,Manchester City FC
+Away,W,Manchester United FC,Manchester City FC
+Home,W,AFC Bournemouth,Manchester City FC
+Away,D,Chelsea FC,Manchester City FC
+Home,D,Liverpool FC,Manchester City FC
+Home,D,Tottenham Hotspur FC,Manchester City FC
+Away,L,Aston Villa FC,Manchester City FC
+Away,W,Luton Town FC,Manchester City FC
+Home,D,Crystal Palace FC,Manchester City FC
+Away,W,Everton FC,Manchester City FC
+Home,W,Sheffield United FC,Manchester City FC
+Away,W,Newcastle United FC,Manchester City FC
+Home,W,Burnley FC,Manchester City FC
+Away,W,Brentford FC,Manchester City FC
+Home,W,Everton FC,Manchester City FC
+Home,D,Chelsea FC,Manchester City FC
+Home,W,Brentford FC,Manchester City FC
+Away,W,AFC Bournemouth,Manchester City FC
+Home,W,Manchester United FC,Manchester City FC
+Away,D,Liverpool FC,Manchester City FC
+Home,D,Arsenal FC,Manchester City FC
+Home,W,Aston Villa FC,Manchester City FC
+Away,W,Crystal Palace FC,Manchester City FC
+Home,W,Luton Town FC,Manchester City FC
+Away,W,Brighton & Hove Albion FC,Manchester City FC
+Away,W,Nottingham Forest FC,Manchester City FC
+Home,W,Wolverhampton Wanderers FC,Manchester City FC
+Away,W,Fulham FC,Manchester City FC
+Away,W,Tottenham Hotspur FC,Manchester City FC
+Home,W,West Ham United FC,Manchester City FC
+Home,W,Nottingham Forest FC,Arsenal FC
+Away,W,Crystal Palace FC,Arsenal FC
+Home,D,Fulham FC,Arsenal FC
+Home,W,Manchester United FC,Arsenal FC
+Away,W,Everton FC,Arsenal FC
+Home,D,Tottenham Hotspur FC,Arsenal FC
+Away,W,AFC Bournemouth,Arsenal FC
+Home,W,Manchester City FC,Arsenal FC
+Away,D,Chelsea FC,Arsenal FC
+Home,W,Sheffield United FC,Arsenal FC
+Away,L,Newcastle United FC,Arsenal FC
+Home,W,Burnley FC,Arsenal FC
+Away,W,Brentford FC,Arsenal FC
+Home,W,Wolverhampton Wanderers FC,Arsenal FC
+Away,W,Luton Town FC,Arsenal FC
+Away,L,Aston Villa FC,Arsenal FC
+Home,W,Brighton & Hove Albion FC,Arsenal FC
+Away,D,Liverpool FC,Arsenal FC
+Home,L,West Ham United FC,Arsenal FC
+Away,L,Fulham FC,Arsenal FC
+Home,W,Crystal Palace FC,Arsenal FC
+Away,W,Nottingham Forest FC,Arsenal FC
+Home,W,Liverpool FC,Arsenal FC
+Away,W,West Ham United FC,Arsenal FC
+Away,W,Burnley FC,Arsenal FC
+Home,W,Newcastle United FC,Arsenal FC
+Away,W,Sheffield United FC,Arsenal FC
+Home,W,Brentford FC,Arsenal FC
+Away,D,Manchester City FC,Arsenal FC
+Home,W,Luton Town FC,Arsenal FC
+Away,W,Brighton & Hove Albion FC,Arsenal FC
+Home,L,Aston Villa FC,Arsenal FC
+Away,W,Wolverhampton Wanderers FC,Arsenal FC
+Home,W,Chelsea FC,Arsenal FC
+Away,W,Tottenham Hotspur FC,Arsenal FC
+Home,W,AFC Bournemouth,Arsenal FC
+Away,W,Manchester United FC,Arsenal FC
+Home,W,Everton FC,Arsenal FC
+Away,D,Chelsea FC,Liverpool FC
+Home,W,AFC Bournemouth,Liverpool FC
+Away,W,Newcastle United FC,Liverpool FC
+Home,W,Aston Villa FC,Liverpool FC
+Away,W,Wolverhampton Wanderers FC,Liverpool FC
+Home,W,West Ham United FC,Liverpool FC
+Away,L,Tottenham Hotspur FC,Liverpool FC
+Away,D,Brighton & Hove Albion FC,Liverpool FC
+Home,W,Everton FC,Liverpool FC
+Home,W,Nottingham Forest FC,Liverpool FC
+Away,D,Luton Town FC,Liverpool FC
+Home,W,Brentford FC,Liverpool FC
+Away,D,Manchester City FC,Liverpool FC
+Home,W,Fulham FC,Liverpool FC
+Away,W,Sheffield United FC,Liverpool FC
+Away,W,Crystal Palace FC,Liverpool FC
+Home,D,Manchester United FC,Liverpool FC
+Home,D,Arsenal FC,Liverpool FC
+Away,W,Burnley FC,Liverpool FC
+Home,W,Newcastle United FC,Liverpool FC
+Away,W,AFC Bournemouth,Liverpool FC
+Home,W,Chelsea FC,Liverpool FC
+Away,L,Arsenal FC,Liverpool FC
+Home,W,Burnley FC,Liverpool FC
+Away,W,Brentford FC,Liverpool FC
+Home,W,Luton Town FC,Liverpool FC
+Away,W,Nottingham Forest FC,Liverpool FC
+Home,D,Manchester City FC,Liverpool FC
+Home,W,Brighton & Hove Albion FC,Liverpool FC
+Home,W,Sheffield United FC,Liverpool FC
+Away,D,Manchester United FC,Liverpool FC
+Home,L,Crystal Palace FC,Liverpool FC
+Away,W,Fulham FC,Liverpool FC
+Away,L,Everton FC,Liverpool FC
+Away,D,West Ham United FC,Liverpool FC
+Home,W,Tottenham Hotspur FC,Liverpool FC
+Away,D,Aston Villa FC,Liverpool FC
+Home,W,Wolverhampton Wanderers FC,Liverpool FC
+Away,L,Newcastle United FC,Aston Villa FC
+Home,W,Everton FC,Aston Villa FC
+Away,W,Burnley FC,Aston Villa FC
+Away,L,Liverpool FC,Aston Villa FC
+Home,W,Crystal Palace FC,Aston Villa FC
+Away,W,Chelsea FC,Aston Villa FC
+Home,W,Brighton & Hove Albion FC,Aston Villa FC
+Away,D,Wolverhampton Wanderers FC,Aston Villa FC
+Home,W,West Ham United FC,Aston Villa FC
+Home,W,Luton Town FC,Aston Villa FC
+Away,L,Nottingham Forest FC,Aston Villa FC
+Home,W,Fulham FC,Aston Villa FC
+Away,W,Tottenham Hotspur FC,Aston Villa FC
+Away,D,AFC Bournemouth,Aston Villa FC
+Home,W,Manchester City FC,Aston Villa FC
+Home,W,Arsenal FC,Aston Villa FC
+Away,W,Brentford FC,Aston Villa FC
+Home,D,Sheffield United FC,Aston Villa FC
+Away,L,Manchester United FC,Aston Villa FC
+Home,W,Burnley FC,Aston Villa FC
+Away,D,Everton FC,Aston Villa FC
+Home,L,Newcastle United FC,Aston Villa FC
+Away,W,Sheffield United FC,Aston Villa FC
+Home,L,Manchester United FC,Aston Villa FC
+Away,W,Fulham FC,Aston Villa FC
+Home,W,Nottingham Forest FC,Aston Villa FC
+Away,W,Luton Town FC,Aston Villa FC
+Home,L,Tottenham Hotspur FC,Aston Villa FC
+Away,D,West Ham United FC,Aston Villa FC
+Home,W,Wolverhampton Wanderers FC,Aston Villa FC
+Away,L,Manchester City FC,Aston Villa FC
+Home,D,Brentford FC,Aston Villa FC
+Away,W,Arsenal FC,Aston Villa FC
+Home,W,AFC Bournemouth,Aston Villa FC
+Home,D,Chelsea FC,Aston Villa FC
+Away,L,Brighton & Hove Albion FC,Aston Villa FC
+Home,D,Liverpool FC,Aston Villa FC
+Away,L,Crystal Palace FC,Aston Villa FC
+Away,D,Brentford FC,Tottenham Hotspur FC
+Home,W,Manchester United FC,Tottenham Hotspur FC
+Away,W,AFC Bournemouth,Tottenham Hotspur FC
+Away,W,Burnley FC,Tottenham Hotspur FC
+Home,W,Sheffield United FC,Tottenham Hotspur FC
+Away,D,Arsenal FC,Tottenham Hotspur FC
+Home,W,Liverpool FC,Tottenham Hotspur FC
+Away,W,Luton Town FC,Tottenham Hotspur FC
+Home,W,Fulham FC,Tottenham Hotspur FC
+Away,W,Crystal Palace FC,Tottenham Hotspur FC
+Home,L,Chelsea FC,Tottenham Hotspur FC
+Away,L,Wolverhampton Wanderers FC,Tottenham Hotspur FC
+Home,L,Aston Villa FC,Tottenham Hotspur FC
+Away,D,Manchester City FC,Tottenham Hotspur FC
+Home,L,West Ham United FC,Tottenham Hotspur FC
+Home,W,Newcastle United FC,Tottenham Hotspur FC
+Away,W,Nottingham Forest FC,Tottenham Hotspur FC
+Home,W,Everton FC,Tottenham Hotspur FC
+Away,L,Brighton & Hove Albion FC,Tottenham Hotspur FC
+Home,W,AFC Bournemouth,Tottenham Hotspur FC
+Away,D,Manchester United FC,Tottenham Hotspur FC
+Home,W,Brentford FC,Tottenham Hotspur FC
+Away,D,Everton FC,Tottenham Hotspur FC
+Home,W,Brighton & Hove Albion FC,Tottenham Hotspur FC
+Home,L,Wolverhampton Wanderers FC,Tottenham Hotspur FC
+Home,W,Crystal Palace FC,Tottenham Hotspur FC
+Away,W,Aston Villa FC,Tottenham Hotspur FC
+Away,L,Fulham FC,Tottenham Hotspur FC
+Home,W,Luton Town FC,Tottenham Hotspur FC
+Away,D,West Ham United FC,Tottenham Hotspur FC
+Home,W,Nottingham Forest FC,Tottenham Hotspur FC
+Away,L,Newcastle United FC,Tottenham Hotspur FC
+Home,L,Arsenal FC,Tottenham Hotspur FC
+Away,L,Chelsea FC,Tottenham Hotspur FC
+Away,L,Liverpool FC,Tottenham Hotspur FC
+Home,W,Burnley FC,Tottenham Hotspur FC
+Home,L,Manchester City FC,Tottenham Hotspur FC
+Away,W,Sheffield United FC,Tottenham Hotspur FC
+Home,D,Liverpool FC,Chelsea FC
+Away,L,West Ham United FC,Chelsea FC
+Home,W,Luton Town FC,Chelsea FC
+Home,L,Nottingham Forest FC,Chelsea FC
+Away,D,AFC Bournemouth,Chelsea FC
+Home,L,Aston Villa FC,Chelsea FC
+Away,W,Fulham FC,Chelsea FC
+Away,W,Burnley FC,Chelsea FC
+Home,D,Arsenal FC,Chelsea FC
+Home,L,Brentford FC,Chelsea FC
+Away,W,Tottenham Hotspur FC,Chelsea FC
+Home,D,Manchester City FC,Chelsea FC
+Away,L,Newcastle United FC,Chelsea FC
+Home,W,Brighton & Hove Albion FC,Chelsea FC
+Away,L,Manchester United FC,Chelsea FC
+Away,L,Everton FC,Chelsea FC
+Home,W,Sheffield United FC,Chelsea FC
+Away,L,Wolverhampton Wanderers FC,Chelsea FC
+Home,W,Crystal Palace FC,Chelsea FC
+Away,W,Luton Town FC,Chelsea FC
+Home,W,Fulham FC,Chelsea FC
+Away,L,Liverpool FC,Chelsea FC
+Home,L,Wolverhampton Wanderers FC,Chelsea FC
+Away,W,Crystal Palace FC,Chelsea FC
+Away,D,Manchester City FC,Chelsea FC
+Away,D,Brentford FC,Chelsea FC
+Home,W,Newcastle United FC,Chelsea FC
+Home,D,Burnley FC,Chelsea FC
+Home,W,Manchester United FC,Chelsea FC
+Away,D,Sheffield United FC,Chelsea FC
+Home,W,Everton FC,Chelsea FC
+Away,L,Arsenal FC,Chelsea FC
+Away,D,Aston Villa FC,Chelsea FC
+Home,W,Tottenham Hotspur FC,Chelsea FC
+Home,W,West Ham United FC,Chelsea FC
+Away,W,Nottingham Forest FC,Chelsea FC
+Away,W,Brighton & Hove Albion FC,Chelsea FC
+Home,W,AFC Bournemouth,Chelsea FC
+Home,W,Aston Villa FC,Newcastle United FC
+Away,L,Manchester City FC,Newcastle United FC
+Home,L,Liverpool FC,Newcastle United FC
+Away,L,Brighton & Hove Albion FC,Newcastle United FC
+Home,W,Brentford FC,Newcastle United FC
+Away,W,Sheffield United FC,Newcastle United FC
+Home,W,Burnley FC,Newcastle United FC
+Away,D,West Ham United FC,Newcastle United FC
+Home,W,Crystal Palace FC,Newcastle United FC
+Away,D,Wolverhampton Wanderers FC,Newcastle United FC
+Home,W,Arsenal FC,Newcastle United FC
+Away,L,AFC Bournemouth,Newcastle United FC
+Home,W,Chelsea FC,Newcastle United FC
+Home,W,Manchester United FC,Newcastle United FC
+Away,L,Everton FC,Newcastle United FC
+Away,L,Tottenham Hotspur FC,Newcastle United FC
+Home,W,Fulham FC,Newcastle United FC
+Away,L,Luton Town FC,Newcastle United FC
+Home,L,Nottingham Forest FC,Newcastle United FC
+Away,L,Liverpool FC,Newcastle United FC
+Home,L,Manchester City FC,Newcastle United FC
+Away,W,Aston Villa FC,Newcastle United FC
+Home,D,Luton Town FC,Newcastle United FC
+Away,W,Nottingham Forest FC,Newcastle United FC
+Home,D,AFC Bournemouth,Newcastle United FC
+Away,L,Arsenal FC,Newcastle United FC
+Home,W,Wolverhampton Wanderers FC,Newcastle United FC
+Away,L,Chelsea FC,Newcastle United FC
+Home,W,West Ham United FC,Newcastle United FC
+Home,D,Everton FC,Newcastle United FC
+Away,W,Fulham FC,Newcastle United FC
+Home,W,Tottenham Hotspur FC,Newcastle United FC
+Away,L,Crystal Palace FC,Newcastle United FC
+Home,W,Sheffield United FC,Newcastle United FC
+Away,W,Burnley FC,Newcastle United FC
+Home,D,Brighton & Hove Albion FC,Newcastle United FC
+Away,L,Manchester United FC,Newcastle United FC
+Away,W,Brentford FC,Newcastle United FC
+Home,W,Wolverhampton Wanderers FC,Manchester United FC
+Away,L,Tottenham Hotspur FC,Manchester United FC
+Home,W,Nottingham Forest FC,Manchester United FC
+Away,L,Arsenal FC,Manchester United FC
+Home,L,Brighton & Hove Albion FC,Manchester United FC
+Away,W,Burnley FC,Manchester United FC
+Home,L,Crystal Palace FC,Manchester United FC
+Home,W,Brentford FC,Manchester United FC
+Away,W,Sheffield United FC,Manchester United FC
+Home,L,Manchester City FC,Manchester United FC
+Away,W,Fulham FC,Manchester United FC
+Home,W,Luton Town FC,Manchester United FC
+Away,W,Everton FC,Manchester United FC
+Away,L,Newcastle United FC,Manchester United FC
+Home,W,Chelsea FC,Manchester United FC
+Home,L,AFC Bournemouth,Manchester United FC
+Away,D,Liverpool FC,Manchester United FC
+Away,L,West Ham United FC,Manchester United FC
+Home,W,Aston Villa FC,Manchester United FC
+Away,L,Nottingham Forest FC,Manchester United FC
+Home,D,Tottenham Hotspur FC,Manchester United FC
+Away,W,Wolverhampton Wanderers FC,Manchester United FC
+Home,W,West Ham United FC,Manchester United FC
+Away,W,Aston Villa FC,Manchester United FC
+Away,W,Luton Town FC,Manchester United FC
+Home,L,Fulham FC,Manchester United FC
+Away,L,Manchester City FC,Manchester United FC
+Home,W,Everton FC,Manchester United FC
+Away,D,Brentford FC,Manchester United FC
+Away,L,Chelsea FC,Manchester United FC
+Home,D,Liverpool FC,Manchester United FC
+Away,D,AFC Bournemouth,Manchester United FC
+Home,W,Sheffield United FC,Manchester United FC
+Home,D,Burnley FC,Manchester United FC
+Away,L,Crystal Palace FC,Manchester United FC
+Home,L,Arsenal FC,Manchester United FC
+Home,W,Newcastle United FC,Manchester United FC
+Away,W,Brighton & Hove Albion FC,Manchester United FC
+Away,D,AFC Bournemouth,West Ham United FC
+Home,W,Chelsea FC,West Ham United FC
+Away,W,Brighton & Hove Albion FC,West Ham United FC
+Away,W,Luton Town FC,West Ham United FC
+Home,L,Manchester City FC,West Ham United FC
+Away,L,Liverpool FC,West Ham United FC
+Home,W,Sheffield United FC,West Ham United FC
+Home,D,Newcastle United FC,West Ham United FC
+Away,L,Aston Villa FC,West Ham United FC
+Home,L,Everton FC,West Ham United FC
+Away,L,Brentford FC,West Ham United FC
+Home,W,Nottingham Forest FC,West Ham United FC
+Away,W,Burnley FC,West Ham United FC
+Home,D,Crystal Palace FC,West Ham United FC
+Away,W,Tottenham Hotspur FC,West Ham United FC
+Away,L,Fulham FC,West Ham United FC
+Home,W,Wolverhampton Wanderers FC,West Ham United FC
+Home,W,Manchester United FC,West Ham United FC
+Away,W,Arsenal FC,West Ham United FC
+Home,D,Brighton & Hove Albion FC,West Ham United FC
+Away,D,Sheffield United FC,West Ham United FC
+Home,D,AFC Bournemouth,West Ham United FC
+Away,L,Manchester United FC,West Ham United FC
+Home,L,Arsenal FC,West Ham United FC
+Away,L,Nottingham Forest FC,West Ham United FC
+Home,W,Brentford FC,West Ham United FC
+Away,W,Everton FC,West Ham United FC
+Home,D,Burnley FC,West Ham United FC
+Home,D,Aston Villa FC,West Ham United FC
+Away,L,Newcastle United FC,West Ham United FC
+Home,D,Tottenham Hotspur FC,West Ham United FC
+Away,W,Wolverhampton Wanderers FC,West Ham United FC
+Home,L,Fulham FC,West Ham United FC
+Away,L,Crystal Palace FC,West Ham United FC
+Home,D,Liverpool FC,West Ham United FC
+Away,L,Chelsea FC,West Ham United FC
+Home,W,Luton Town FC,West Ham United FC
+Away,L,Manchester City FC,West Ham United FC
+Away,W,Sheffield United FC,Crystal Palace FC
+Home,L,Arsenal FC,Crystal Palace FC
+Away,D,Brentford FC,Crystal Palace FC
+Home,W,Wolverhampton Wanderers FC,Crystal Palace FC
+Away,L,Aston Villa FC,Crystal Palace FC
+Home,D,Fulham FC,Crystal Palace FC
+Away,W,Manchester United FC,Crystal Palace FC
+Home,D,Nottingham Forest FC,Crystal Palace FC
+Away,L,Newcastle United FC,Crystal Palace FC
+Home,L,Tottenham Hotspur FC,Crystal Palace FC
+Away,W,Burnley FC,Crystal Palace FC
+Home,L,Everton FC,Crystal Palace FC
+Away,L,Luton Town FC,Crystal Palace FC
+Away,D,West Ham United FC,Crystal Palace FC
+Home,L,AFC Bournemouth,Crystal Palace FC
+Home,L,Liverpool FC,Crystal Palace FC
+Away,D,Manchester City FC,Crystal Palace FC
+Home,D,Brighton & Hove Albion FC,Crystal Palace FC
+Away,L,Chelsea FC,Crystal Palace FC
+Home,W,Brentford FC,Crystal Palace FC
+Away,L,Arsenal FC,Crystal Palace FC
+Home,W,Sheffield United FC,Crystal Palace FC
+Away,L,Brighton & Hove Albion FC,Crystal Palace FC
+Home,L,Chelsea FC,Crystal Palace FC
+Away,D,Everton FC,Crystal Palace FC
+Home,W,Burnley FC,Crystal Palace FC
+Away,L,Tottenham Hotspur FC,Crystal Palace FC
+Home,D,Luton Town FC,Crystal Palace FC
+Away,D,Nottingham Forest FC,Crystal Palace FC
+Away,L,AFC Bournemouth,Crystal Palace FC
+Home,L,Manchester City FC,Crystal Palace FC
+Away,W,Liverpool FC,Crystal Palace FC
+Home,W,West Ham United FC,Crystal Palace FC
+Home,W,Newcastle United FC,Crystal Palace FC
+Away,D,Fulham FC,Crystal Palace FC
+Home,W,Manchester United FC,Crystal Palace FC
+Away,W,Wolverhampton Wanderers FC,Crystal Palace FC
+Home,W,Aston Villa FC,Crystal Palace FC
+Home,W,Luton Town FC,Brighton & Hove Albion FC
+Away,W,Wolverhampton Wanderers FC,Brighton & Hove Albion FC
+Home,L,West Ham United FC,Brighton & Hove Albion FC
+Home,W,Newcastle United FC,Brighton & Hove Albion FC
+Away,W,Manchester United FC,Brighton & Hove Albion FC
+Home,W,AFC Bournemouth,Brighton & Hove Albion FC
+Away,L,Aston Villa FC,Brighton & Hove Albion FC
+Home,D,Liverpool FC,Brighton & Hove Albion FC
+Away,L,Manchester City FC,Brighton & Hove Albion FC
+Home,D,Fulham FC,Brighton & Hove Albion FC
+Away,D,Everton FC,Brighton & Hove Albion FC
+Home,D,Sheffield United FC,Brighton & Hove Albion FC
+Away,W,Nottingham Forest FC,Brighton & Hove Albion FC
+Away,L,Chelsea FC,Brighton & Hove Albion FC
+Home,W,Brentford FC,Brighton & Hove Albion FC
+Home,D,Burnley FC,Brighton & Hove Albion FC
+Away,L,Arsenal FC,Brighton & Hove Albion FC
+Away,D,Crystal Palace FC,Brighton & Hove Albion FC
+Home,W,Tottenham Hotspur FC,Brighton & Hove Albion FC
+Away,D,West Ham United FC,Brighton & Hove Albion FC
+Home,D,Wolverhampton Wanderers FC,Brighton & Hove Albion FC
+Away,L,Luton Town FC,Brighton & Hove Albion FC
+Home,W,Crystal Palace FC,Brighton & Hove Albion FC
+Away,L,Tottenham Hotspur FC,Brighton & Hove Albion FC
+Away,W,Sheffield United FC,Brighton & Hove Albion FC
+Home,D,Everton FC,Brighton & Hove Albion FC
+Away,L,Fulham FC,Brighton & Hove Albion FC
+Home,W,Nottingham Forest FC,Brighton & Hove Albion FC
+Away,L,Liverpool FC,Brighton & Hove Albion FC
+Away,D,Brentford FC,Brighton & Hove Albion FC
+Home,L,Arsenal FC,Brighton & Hove Albion FC
+Away,D,Burnley FC,Brighton & Hove Albion FC
+Home,L,Manchester City FC,Brighton & Hove Albion FC
+Away,L,AFC Bournemouth,Brighton & Hove Albion FC
+Home,W,Aston Villa FC,Brighton & Hove Albion FC
+Away,D,Newcastle United FC,Brighton & Hove Albion FC
+Home,L,Chelsea FC,Brighton & Hove Albion FC
+Home,L,Manchester United FC,Brighton & Hove Albion FC
+Home,D,West Ham United FC,AFC Bournemouth
+Away,L,Liverpool FC,AFC Bournemouth
+Home,L,Tottenham Hotspur FC,AFC Bournemouth
+Away,D,Brentford FC,AFC Bournemouth
+Home,D,Chelsea FC,AFC Bournemouth
+Away,L,Brighton & Hove Albion FC,AFC Bournemouth
+Home,L,Arsenal FC,AFC Bournemouth
+Away,L,Everton FC,AFC Bournemouth
+Home,L,Wolverhampton Wanderers FC,AFC Bournemouth
+Home,W,Burnley FC,AFC Bournemouth
+Away,L,Manchester City FC,AFC Bournemouth
+Home,W,Newcastle United FC,AFC Bournemouth
+Away,W,Sheffield United FC,AFC Bournemouth
+Home,D,Aston Villa FC,AFC Bournemouth
+Away,W,Crystal Palace FC,AFC Bournemouth
+Away,W,Manchester United FC,AFC Bournemouth
+Away,W,Nottingham Forest FC,AFC Bournemouth
+Home,W,Fulham FC,AFC Bournemouth
+Away,L,Tottenham Hotspur FC,AFC Bournemouth
+Home,L,Liverpool FC,AFC Bournemouth
+Away,D,West Ham United FC,AFC Bournemouth
+Home,D,Nottingham Forest FC,AFC Bournemouth
+Away,L,Fulham FC,AFC Bournemouth
+Away,D,Newcastle United FC,AFC Bournemouth
+Home,L,Manchester City FC,AFC Bournemouth
+Away,W,Burnley FC,AFC Bournemouth
+Home,D,Sheffield United FC,AFC Bournemouth
+Home,W,Luton Town FC,AFC Bournemouth
+Home,W,Everton FC,AFC Bournemouth
+Home,W,Crystal Palace FC,AFC Bournemouth
+Away,L,Luton Town FC,AFC Bournemouth
+Home,D,Manchester United FC,AFC Bournemouth
+Away,L,Aston Villa FC,AFC Bournemouth
+Away,W,Wolverhampton Wanderers FC,AFC Bournemouth
+Home,W,Brighton & Hove Albion FC,AFC Bournemouth
+Away,L,Arsenal FC,AFC Bournemouth
+Home,L,Brentford FC,AFC Bournemouth
+Away,L,Chelsea FC,AFC Bournemouth
+Away,W,Everton FC,Fulham FC
+Home,L,Brentford FC,Fulham FC
+Away,D,Arsenal FC,Fulham FC
+Away,L,Manchester City FC,Fulham FC
+Home,W,Luton Town FC,Fulham FC
+Away,D,Crystal Palace FC,Fulham FC
+Home,L,Chelsea FC,Fulham FC
+Home,W,Sheffield United FC,Fulham FC
+Away,L,Tottenham Hotspur FC,Fulham FC
+Away,D,Brighton & Hove Albion FC,Fulham FC
+Home,L,Manchester United FC,Fulham FC
+Away,L,Aston Villa FC,Fulham FC
+Home,W,Wolverhampton Wanderers FC,Fulham FC
+Away,L,Liverpool FC,Fulham FC
+Home,W,Nottingham Forest FC,Fulham FC
+Home,W,West Ham United FC,Fulham FC
+Away,L,Newcastle United FC,Fulham FC
+Home,L,Burnley FC,Fulham FC
+Away,L,AFC Bournemouth,Fulham FC
+Home,W,Arsenal FC,Fulham FC
+Away,L,Chelsea FC,Fulham FC
+Home,D,Everton FC,Fulham FC
+Away,D,Burnley FC,Fulham FC
+Home,W,AFC Bournemouth,Fulham FC
+Home,L,Aston Villa FC,Fulham FC
+Away,W,Manchester United FC,Fulham FC
+Home,W,Brighton & Hove Albion FC,Fulham FC
+Away,L,Wolverhampton Wanderers FC,Fulham FC
+Home,W,Tottenham Hotspur FC,Fulham FC
+Away,D,Sheffield United FC,Fulham FC
+Away,L,Nottingham Forest FC,Fulham FC
+Home,L,Newcastle United FC,Fulham FC
+Away,W,West Ham United FC,Fulham FC
+Home,L,Liverpool FC,Fulham FC
+Home,D,Crystal Palace FC,Fulham FC
+Away,D,Brentford FC,Fulham FC
+Home,L,Manchester City FC,Fulham FC
+Away,W,Luton Town FC,Fulham FC
+Away,L,Manchester United FC,Wolverhampton Wanderers FC
+Home,L,Brighton & Hove Albion FC,Wolverhampton Wanderers FC
+Away,W,Everton FC,Wolverhampton Wanderers FC
+Away,L,Crystal Palace FC,Wolverhampton Wanderers FC
+Home,L,Liverpool FC,Wolverhampton Wanderers FC
+Away,D,Luton Town FC,Wolverhampton Wanderers FC
+Home,W,Manchester City FC,Wolverhampton Wanderers FC
+Home,D,Aston Villa FC,Wolverhampton Wanderers FC
+Away,W,AFC Bournemouth,Wolverhampton Wanderers FC
+Home,D,Newcastle United FC,Wolverhampton Wanderers FC
+Away,L,Sheffield United FC,Wolverhampton Wanderers FC
+Home,W,Tottenham Hotspur FC,Wolverhampton Wanderers FC
+Away,L,Fulham FC,Wolverhampton Wanderers FC
+Away,L,Arsenal FC,Wolverhampton Wanderers FC
+Home,W,Burnley FC,Wolverhampton Wanderers FC
+Home,D,Nottingham Forest FC,Wolverhampton Wanderers FC
+Away,L,West Ham United FC,Wolverhampton Wanderers FC
+Home,W,Chelsea FC,Wolverhampton Wanderers FC
+Away,W,Brentford FC,Wolverhampton Wanderers FC
+Home,W,Everton FC,Wolverhampton Wanderers FC
+Away,D,Brighton & Hove Albion FC,Wolverhampton Wanderers FC
+Home,L,Manchester United FC,Wolverhampton Wanderers FC
+Away,W,Chelsea FC,Wolverhampton Wanderers FC
+Home,L,Brentford FC,Wolverhampton Wanderers FC
+Away,W,Tottenham Hotspur FC,Wolverhampton Wanderers FC
+Home,W,Sheffield United FC,Wolverhampton Wanderers FC
+Away,L,Newcastle United FC,Wolverhampton Wanderers FC
+Home,W,Fulham FC,Wolverhampton Wanderers FC
+Away,L,Aston Villa FC,Wolverhampton Wanderers FC
+Away,D,Burnley FC,Wolverhampton Wanderers FC
+Home,L,West Ham United FC,Wolverhampton Wanderers FC
+Away,D,Nottingham Forest FC,Wolverhampton Wanderers FC
+Home,L,Arsenal FC,Wolverhampton Wanderers FC
+Home,L,AFC Bournemouth,Wolverhampton Wanderers FC
+Home,W,Luton Town FC,Wolverhampton Wanderers FC
+Away,L,Manchester City FC,Wolverhampton Wanderers FC
+Home,L,Crystal Palace FC,Wolverhampton Wanderers FC
+Away,L,Liverpool FC,Wolverhampton Wanderers FC
+Home,L,Fulham FC,Everton FC
+Away,L,Aston Villa FC,Everton FC
+Home,L,Wolverhampton Wanderers FC,Everton FC
+Away,D,Sheffield United FC,Everton FC
+Home,L,Arsenal FC,Everton FC
+Away,W,Brentford FC,Everton FC
+Home,L,Luton Town FC,Everton FC
+Home,W,AFC Bournemouth,Everton FC
+Away,L,Liverpool FC,Everton FC
+Away,W,West Ham United FC,Everton FC
+Home,D,Brighton & Hove Albion FC,Everton FC
+Away,W,Crystal Palace FC,Everton FC
+Home,L,Manchester United FC,Everton FC
+Away,W,Nottingham Forest FC,Everton FC
+Home,W,Newcastle United FC,Everton FC
+Home,W,Chelsea FC,Everton FC
+Away,W,Burnley FC,Everton FC
+Away,L,Tottenham Hotspur FC,Everton FC
+Home,L,Manchester City FC,Everton FC
+Away,L,Wolverhampton Wanderers FC,Everton FC
+Home,D,Aston Villa FC,Everton FC
+Away,D,Fulham FC,Everton FC
+Home,D,Tottenham Hotspur FC,Everton FC
+Away,L,Manchester City FC,Everton FC
+Home,D,Crystal Palace FC,Everton FC
+Away,D,Brighton & Hove Albion FC,Everton FC
+Home,L,West Ham United FC,Everton FC
+Away,L,Manchester United FC,Everton FC
+Away,L,AFC Bournemouth,Everton FC
+Away,D,Newcastle United FC,Everton FC
+Home,W,Burnley FC,Everton FC
+Away,L,Chelsea FC,Everton FC
+Home,W,Nottingham Forest FC,Everton FC
+Home,W,Liverpool FC,Everton FC
+Home,W,Brentford FC,Everton FC
+Away,D,Luton Town FC,Everton FC
+Home,W,Sheffield United FC,Everton FC
+Away,L,Arsenal FC,Everton FC
+Home,D,Tottenham Hotspur FC,Brentford FC
+Away,W,Fulham FC,Brentford FC
+Home,D,Crystal Palace FC,Brentford FC
+Home,D,AFC Bournemouth,Brentford FC
+Away,L,Newcastle United FC,Brentford FC
+Home,L,Everton FC,Brentford FC
+Away,D,Nottingham Forest FC,Brentford FC
+Away,L,Manchester United FC,Brentford FC
+Home,W,Burnley FC,Brentford FC
+Away,W,Chelsea FC,Brentford FC
+Home,W,West Ham United FC,Brentford FC
+Away,L,Liverpool FC,Brentford FC
+Home,L,Arsenal FC,Brentford FC
+Home,W,Luton Town FC,Brentford FC
+Away,L,Brighton & Hove Albion FC,Brentford FC
+Away,L,Sheffield United FC,Brentford FC
+Home,L,Aston Villa FC,Brentford FC
+Home,L,Wolverhampton Wanderers FC,Brentford FC
+Away,L,Crystal Palace FC,Brentford FC
+Home,W,Nottingham Forest FC,Brentford FC
+Away,L,Tottenham Hotspur FC,Brentford FC
+Home,L,Manchester City FC,Brentford FC
+Away,W,Wolverhampton Wanderers FC,Brentford FC
+Home,L,Liverpool FC,Brentford FC
+Away,L,Manchester City FC,Brentford FC
+Away,L,West Ham United FC,Brentford FC
+Home,D,Chelsea FC,Brentford FC
+Away,L,Arsenal FC,Brentford FC
+Away,L,Burnley FC,Brentford FC
+Home,D,Manchester United FC,Brentford FC
+Home,D,Brighton & Hove Albion FC,Brentford FC
+Away,D,Aston Villa FC,Brentford FC
+Home,W,Sheffield United FC,Brentford FC
+Away,W,Luton Town FC,Brentford FC
+Away,L,Everton FC,Brentford FC
+Home,D,Fulham FC,Brentford FC
+Away,W,AFC Bournemouth,Brentford FC
+Home,L,Newcastle United FC,Brentford FC
+Away,L,Arsenal FC,Nottingham Forest FC
+Home,W,Sheffield United FC,Nottingham Forest FC
+Away,L,Manchester United FC,Nottingham Forest FC
+Away,W,Chelsea FC,Nottingham Forest FC
+Home,D,Burnley FC,Nottingham Forest FC
+Away,L,Manchester City FC,Nottingham Forest FC
+Home,D,Brentford FC,Nottingham Forest FC
+Away,D,Crystal Palace FC,Nottingham Forest FC
+Home,D,Luton Town FC,Nottingham Forest FC
+Away,L,Liverpool FC,Nottingham Forest FC
+Home,W,Aston Villa FC,Nottingham Forest FC
+Away,L,West Ham United FC,Nottingham Forest FC
+Home,L,Brighton & Hove Albion FC,Nottingham Forest FC
+Home,L,Everton FC,Nottingham Forest FC
+Away,L,Fulham FC,Nottingham Forest FC
+Away,D,Wolverhampton Wanderers FC,Nottingham Forest FC
+Home,L,Tottenham Hotspur FC,Nottingham Forest FC
+Home,L,AFC Bournemouth,Nottingham Forest FC
+Away,W,Newcastle United FC,Nottingham Forest FC
+Home,W,Manchester United FC,Nottingham Forest FC
+Away,L,Brentford FC,Nottingham Forest FC
+Home,L,Arsenal FC,Nottingham Forest FC
+Away,D,AFC Bournemouth,Nottingham Forest FC
+Home,L,Newcastle United FC,Nottingham Forest FC
+Home,W,West Ham United FC,Nottingham Forest FC
+Away,L,Aston Villa FC,Nottingham Forest FC
+Home,L,Liverpool FC,Nottingham Forest FC
+Away,L,Brighton & Hove Albion FC,Nottingham Forest FC
+Away,D,Luton Town FC,Nottingham Forest FC
+Home,D,Crystal Palace FC,Nottingham Forest FC
+Home,W,Fulham FC,Nottingham Forest FC
+Away,L,Tottenham Hotspur FC,Nottingham Forest FC
+Home,D,Wolverhampton Wanderers FC,Nottingham Forest FC
+Away,L,Everton FC,Nottingham Forest FC
+Home,L,Manchester City FC,Nottingham Forest FC
+Away,W,Sheffield United FC,Nottingham Forest FC
+Home,L,Chelsea FC,Nottingham Forest FC
+Away,W,Burnley FC,Nottingham Forest FC
+Away,L,Brighton & Hove Albion FC,Luton Town FC
+Away,L,Chelsea FC,Luton Town FC
+Home,L,West Ham United FC,Luton Town FC
+Away,L,Fulham FC,Luton Town FC
+Home,D,Wolverhampton Wanderers FC,Luton Town FC
+Away,W,Everton FC,Luton Town FC
+Home,L,Burnley FC,Luton Town FC
+Home,L,Tottenham Hotspur FC,Luton Town FC
+Away,D,Nottingham Forest FC,Luton Town FC
+Away,L,Aston Villa FC,Luton Town FC
+Home,D,Liverpool FC,Luton Town FC
+Away,L,Manchester United FC,Luton Town FC
+Home,W,Crystal Palace FC,Luton Town FC
+Away,L,Brentford FC,Luton Town FC
+Home,L,Arsenal FC,Luton Town FC
+Home,L,Manchester City FC,Luton Town FC
+Home,W,Newcastle United FC,Luton Town FC
+Away,W,Sheffield United FC,Luton Town FC
+Home,L,Chelsea FC,Luton Town FC
+Away,D,Burnley FC,Luton Town FC
+Home,W,Brighton & Hove Albion FC,Luton Town FC
+Away,D,Newcastle United FC,Luton Town FC
+Home,L,Sheffield United FC,Luton Town FC
+Home,L,Manchester United FC,Luton Town FC
+Away,L,Liverpool FC,Luton Town FC
+Home,L,Aston Villa FC,Luton Town FC
+Away,D,Crystal Palace FC,Luton Town FC
+Away,L,AFC Bournemouth,Luton Town FC
+Home,D,Nottingham Forest FC,Luton Town FC
+Away,L,Tottenham Hotspur FC,Luton Town FC
+Away,L,Arsenal FC,Luton Town FC
+Home,W,AFC Bournemouth,Luton Town FC
+Away,L,Manchester City FC,Luton Town FC
+Home,L,Brentford FC,Luton Town FC
+Away,L,Wolverhampton Wanderers FC,Luton Town FC
+Home,D,Everton FC,Luton Town FC
+Away,L,West Ham United FC,Luton Town FC
+Home,L,Fulham FC,Luton Town FC
+Home,L,Manchester City FC,Burnley FC
+Home,L,Aston Villa FC,Burnley FC
+Home,L,Tottenham Hotspur FC,Burnley FC
+Away,D,Nottingham Forest FC,Burnley FC
+Home,L,Manchester United FC,Burnley FC
+Away,L,Newcastle United FC,Burnley FC
+Away,W,Luton Town FC,Burnley FC
+Home,L,Chelsea FC,Burnley FC
+Away,L,Brentford FC,Burnley FC
+Away,L,AFC Bournemouth,Burnley FC
+Home,L,Crystal Palace FC,Burnley FC
+Away,L,Arsenal FC,Burnley FC
+Home,L,West Ham United FC,Burnley FC
+Home,W,Sheffield United FC,Burnley FC
+Away,L,Wolverhampton Wanderers FC,Burnley FC
+Away,D,Brighton & Hove Albion FC,Burnley FC
+Home,L,Everton FC,Burnley FC
+Away,W,Fulham FC,Burnley FC
+Home,L,Liverpool FC,Burnley FC
+Away,L,Aston Villa FC,Burnley FC
+Home,D,Luton Town FC,Burnley FC
+Away,L,Manchester City FC,Burnley FC
+Home,D,Fulham FC,Burnley FC
+Away,L,Liverpool FC,Burnley FC
+Home,L,Arsenal FC,Burnley FC
+Away,L,Crystal Palace FC,Burnley FC
+Home,L,AFC Bournemouth,Burnley FC
+Away,D,West Ham United FC,Burnley FC
+Home,W,Brentford FC,Burnley FC
+Away,D,Chelsea FC,Burnley FC
+Home,D,Wolverhampton Wanderers FC,Burnley FC
+Away,L,Everton FC,Burnley FC
+Home,D,Brighton & Hove Albion FC,Burnley FC
+Away,W,Sheffield United FC,Burnley FC
+Away,D,Manchester United FC,Burnley FC
+Home,L,Newcastle United FC,Burnley FC
+Away,L,Tottenham Hotspur FC,Burnley FC
+Home,L,Nottingham Forest FC,Burnley FC
+Home,L,Crystal Palace FC,Sheffield United FC
+Away,L,Nottingham Forest FC,Sheffield United FC
+Home,L,Manchester City FC,Sheffield United FC
+Home,D,Everton FC,Sheffield United FC
+Away,L,Tottenham Hotspur FC,Sheffield United FC
+Home,L,Newcastle United FC,Sheffield United FC
+Away,L,West Ham United FC,Sheffield United FC
+Away,L,Fulham FC,Sheffield United FC
+Home,L,Manchester United FC,Sheffield United FC
+Away,L,Arsenal FC,Sheffield United FC
+Home,W,Wolverhampton Wanderers FC,Sheffield United FC
+Away,D,Brighton & Hove Albion FC,Sheffield United FC
+Home,L,AFC Bournemouth,Sheffield United FC
+Away,L,Burnley FC,Sheffield United FC
+Home,L,Liverpool FC,Sheffield United FC
+Home,W,Brentford FC,Sheffield United FC
+Away,L,Chelsea FC,Sheffield United FC
+Away,D,Aston Villa FC,Sheffield United FC
+Home,L,Luton Town FC,Sheffield United FC
+Away,L,Manchester City FC,Sheffield United FC
+Home,D,West Ham United FC,Sheffield United FC
+Away,L,Crystal Palace FC,Sheffield United FC
+Home,L,Aston Villa FC,Sheffield United FC
+Away,W,Luton Town FC,Sheffield United FC
+Home,L,Brighton & Hove Albion FC,Sheffield United FC
+Away,L,Wolverhampton Wanderers FC,Sheffield United FC
+Home,L,Arsenal FC,Sheffield United FC
+Away,D,AFC Bournemouth,Sheffield United FC
+Home,D,Fulham FC,Sheffield United FC
+Away,L,Liverpool FC,Sheffield United FC
+Home,D,Chelsea FC,Sheffield United FC
+Away,L,Brentford FC,Sheffield United FC
+Home,L,Burnley FC,Sheffield United FC
+Away,L,Manchester United FC,Sheffield United FC
+Away,L,Newcastle United FC,Sheffield United FC
+Home,L,Nottingham Forest FC,Sheffield United FC
+Away,L,Everton FC,Sheffield United FC
+Home,L,Tottenham Hotspur FC,Sheffield United FC
